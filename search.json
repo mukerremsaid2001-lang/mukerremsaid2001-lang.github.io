@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download as PDF"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\n\n2026– MA, Political Science — Boğaziçi University\n\n\n2020–2026 BA, Philosophy (primary) and History (double major) — Boğaziçi University"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "Curriculum Vitae",
+    "section": "Skills",
+    "text": "Skills\nMethods — panel data, network analysis (ERGM), agent-based modeling, text-as-data, stance classification\nSoftware — R, Python, NetLogo, SQL, Git, Quarto\nLanguages — Turkish (native), English (fluent), French (elementary)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mükerrem Said Özdemir",
+    "section": "",
+    "text": "I am an MA student in Political Science at Boğaziçi University, where I also completed a double major in Philosophy and History, alongside courses from Political Science.\nMy thesis research asks how much of an authoritarian regime’s apparent support is real. I study preference falsification — the gap between what people say in public and what they believe in private — and how that gap behaves in the period before regimes become unstable. My thesis measures this gap in Turkey by comparing survey opinion against public discourse on social media, and tests whether it widens most sharply on issues where dissent is costliest.\nMethodologically I work with panel estimation, Turkish-language NLP, agent-based models, and network analysis. The common thread across all of it is inference about hidden states from noisy observable signals."
+  },
+  {
+    "objectID": "index.html#interests",
+    "href": "index.html#interests",
+    "title": "Mükerrem Said Özdemir",
+    "section": "Interests",
+    "text": "Interests\n\nComparative authoritarianism and regime change\nPreference falsification and opinion dynamics\nComputational social science and Turkish NLP\nPolitical epistemology"
+  },
+  {
+    "objectID": "index.html#elsewhere",
+    "href": "index.html#elsewhere",
+    "title": "Mükerrem Said Özdemir",
+    "section": "Elsewhere",
+    "text": "Elsewhere\nGitHub · mukerremsaid2001 at gmail dot com"
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Occasional writing on methods, measurement, and things I am reading.\n\n\n\n\n\n\n\n\n\nWhat a preference gap actually measures\n\n\nOn why survey-minus-social-media is not the same thing as falsification, and what has to be assumed to bridge them.\n\n\n\n\n\nAugust 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Master’s thesis. Constructs a time-varying measure of preference falsification by comparing private opinion in national surveys against expressed opinion in Turkish-language social media, using stance classification with BERTurk. Tests whether the resulting gap co-moves with protest mobilization, whether the relationship is punctuated rather than linear, and whether the gap is widest on issues carrying the highest cost of dissent.\n\n\n\nAgent-based model extending Granovetter-style threshold dynamics to settings where agents observe a distorted signal of aggregate support. Implemented in NetLogo.\nRepository"
+  },
+  {
+    "objectID": "research.html#in-progress",
+    "href": "research.html#in-progress",
+    "title": "Research",
+    "section": "",
+    "text": "Master’s thesis. Constructs a time-varying measure of preference falsification by comparing private opinion in national surveys against expressed opinion in Turkish-language social media, using stance classification with BERTurk. Tests whether the resulting gap co-moves with protest mobilization, whether the relationship is punctuated rather than linear, and whether the gap is widest on issues carrying the highest cost of dissent.\n\n\n\nAgent-based model extending Granovetter-style threshold dynamics to settings where agents observe a distorted signal of aggregate support. Implemented in NetLogo.\nRepository"
+  },
+  {
+    "objectID": "research.html#selected-projects",
+    "href": "research.html#selected-projects",
+    "title": "Research",
+    "section": "Selected projects",
+    "text": "Selected projects\n\nAlliance formation in the Correlates of War network\nExponential random graph models of interstate alliance ties, testing whether alliance formation is driven by dyadic attributes or by endogenous network processes such as triadic closure.\nRepository\n\n\nNeighborhood determinants of park satisfaction in Istanbul\nCross-sectional OLS with heteroskedasticity-robust standard errors, using municipal survey data.\nRepository"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Department of Political Science and International Relations\nBoğaziçi University, Bebek, Istanbul\nmukerremsaid2001 at gmail dot com\nGitHub · LinkedIn"
+  },
+  {
+    "objectID": "notes/first-post.html",
+    "href": "notes/first-post.html",
+    "title": "What a preference gap actually measures",
+    "section": "",
+    "text": "Write here, or delete this file. Every .qmd you drop into the notes/ folder appears automatically on the Notes page, sorted by date.\nEach post needs a title, a description, and a date in its front matter. Nothing else is required."
+  }
+]
