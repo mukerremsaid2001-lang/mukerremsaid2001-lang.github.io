@@ -1,0 +1,20 @@
+
+
+![](images/portrait.jpg){.portrait}
+
+I am an MA student in Political Science at [Boğaziçi University](https://polsci.bogazici.edu.tr/), where I also completed a double major in Philosophy and History, alongside courses from Political Science. 
+
+My thesis research asks how much of an authoritarian regime's apparent support is real. I study preference falsification — the gap between what people say in public and what they believe in private — and how that gap behaves in the period before regimes become unstable. My thesis measures this gap in Turkey by comparing survey opinion against public discourse on social media, and tests whether it widens most sharply on issues where dissent is costliest.
+
+Methodologically I work with panel estimation, Turkish-language NLP, agent-based models, and network analysis. The common thread across all of it is inference about hidden states from noisy observable signals.
+
+## Interests
+
+- Comparative authoritarianism and regime change
+- Preference falsification and opinion dynamics
+- Computational social science and Turkish NLP
+- Political epistemology
+
+## Elsewhere
+
+[GitHub](https://github.com/USERNAME) ·  [mukerremsaid2001@gmail.com](mailto:mukerremsaid2001@gmail.com)

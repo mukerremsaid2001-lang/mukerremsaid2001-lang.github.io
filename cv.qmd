@@ -1,0 +1,28 @@
+---
+title: "Curriculum Vitae"
+---
+
+[Download as PDF](files/cv.pdf)
+
+## Education
+
+::: {.entry}
+[2026–]{.year}
+MA, Political Science — Boğaziçi University
+:::
+
+::: {.entry}
+[2020–2026]{.year}
+BA, Philosophy (primary) and History (double major) — Boğaziçi University
+:::
+
+
+## Skills
+
+**Methods** — panel data, network analysis (ERGM), agent-based modeling, text-as-data, stance classification
+
+**Software** — R, Python, NetLogo, SQL, Git, Quarto
+
+**Languages** — Turkish (native), English (fluent), French (elementary)
+
+

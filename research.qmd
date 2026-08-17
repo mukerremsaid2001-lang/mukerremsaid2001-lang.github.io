@@ -1,0 +1,34 @@
+---
+title: "Research"
+---
+
+## In progress
+
+### Measuring the preference gap in Turkey, 2013–2023
+
+Master's thesis. Constructs a time-varying measure of preference falsification by comparing private opinion in national surveys against expressed opinion in Turkish-language social media, using stance classification with BERTurk. Tests whether the resulting gap co-moves with protest mobilization, whether the relationship is punctuated rather than linear, and whether the gap is widest on issues carrying the highest cost of dissent.
+
+
+
+### Threshold dynamics under falsified preferences
+
+Agent-based model extending Granovetter-style threshold dynamics to settings where agents observe a distorted signal of aggregate support. Implemented in NetLogo.
+
+[Repository](https://github.com/USERNAME)
+
+## Selected projects
+
+### Alliance formation in the Correlates of War network
+
+Exponential random graph models of interstate alliance ties, testing whether alliance formation is driven by dyadic attributes or by endogenous network processes such as triadic closure.
+
+[Repository](https://github.com/USERNAME)
+
+### Neighborhood determinants of park satisfaction in Istanbul
+
+Cross-sectional OLS with heteroskedasticity-robust standard errors, using municipal survey data.
+
+[Repository](https://github.com/USERNAME)
+
+
+

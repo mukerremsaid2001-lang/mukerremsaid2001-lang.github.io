@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Mükerrem Said Özdemir"
+  description: "MA student in Political Science, Boğaziçi University. Comparative authoritarianism, preference falsification, computational social science."
+  # After you create the GitHub repo, replace USERNAME below:
+  site-url: "https://mukerremsaid2001-lang.github.io"
+  favicon: images/headshot.jpg
+
+  navbar:
+    search: false
+    logo: images/headshot.jpg
+    logo-alt: "Portrait"
+    title: "Mükerrem Said Özdemir"
+    left:
+      - text: "About"
+        href: index.qmd
+      - text: "Research"
+        href: research.qmd
+      - text: "CV"
+        href: cv.qmd
+      - text: "Notes"
+        href: notes.qmd
+      - text: "Contact"
+        href: contact.qmd
+        
+
+  page-footer:
+    center: "Built with Quarto · © 2026 Mükerrem Said Özdemir"
+
+format:
+  html:
+    theme:
+      - litera
+      - custom.scss
+    toc: false
+    page-layout: article
+    include-in-header: head.html
+    link-external-newwindow: true
+    email-obfuscation: javascript

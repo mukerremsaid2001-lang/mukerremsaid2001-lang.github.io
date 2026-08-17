@@ -1,0 +1,11 @@
+---
+title: "Notes"
+listing:
+  contents: notes
+  type: default
+  sort: "date desc"
+  fields: [date, title, description]
+  date-format: "MMMM YYYY"
+---
+
+Occasional writing on methods, measurement, and things I am reading.

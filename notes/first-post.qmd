@@ -1,0 +1,9 @@
+---
+title: "What a preference gap actually measures"
+description: "On why survey-minus-social-media is not the same thing as falsification, and what has to be assumed to bridge them."
+date: 2026-08-17
+---
+
+Write here, or delete this file. Every `.qmd` you drop into the `notes/` folder appears automatically on the Notes page, sorted by date.
+
+Each post needs a title, a description, and a date in its front matter. Nothing else is required.
